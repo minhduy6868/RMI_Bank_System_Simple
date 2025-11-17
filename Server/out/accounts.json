@@ -1,0 +1,32 @@
+[
+  {
+    "accountNumber": "1001",
+    "accountName": "Nguyen Van A",
+    "balance": 1000000.0
+  },
+  {
+    "accountNumber": "1002",
+    "accountName": "Tran Thi B",
+    "balance": 2000000.0
+  },
+  {
+    "accountNumber": "1003",
+    "accountName": "Le Van C",
+    "balance": 1500000.0
+  },
+  {
+    "accountNumber": "1028",
+    "accountName": "Minh Duy",
+    "balance": 7.06813E9
+  },
+  {
+    "accountNumber": "1027",
+    "accountName": "Le Tham",
+    "balance": 1.303142E10
+  },
+  {
+    "accountNumber": "1026",
+    "accountName": "Xuan Ngoc",
+    "balance": 9950000.0
+  }
+]
